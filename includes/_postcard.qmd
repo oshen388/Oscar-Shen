@@ -1,0 +1,19 @@
+```{=html}
+<div class="portrait-stage">
+  <div class="map-mat" aria-hidden="true"></div>
+  <div class="postcard-frame">
+    <div class="postcard" id="portrait-card" data-side="front">
+      <div class="card-face card-front" data-front>
+        <img src="assets/oscar-shen.webp" class="about-portrait" alt="Portrait of Oscar Shen" width="1120" height="1680" fetchpriority="high">
+      </div>
+      <div class="card-face card-back" data-back aria-hidden="true">
+        <div class="postcard-label"><span>Postcard</span><span class="air-stamp" aria-hidden="true">✈︎</span></div>
+        <p class="back-title">Off the clock</p>
+        <p>I follow Formula One and go plane spotting in LA.</p>
+        <p class="signed">Oscar</p>
+      </div>
+    </div>
+  </div>
+  <button class="flip-control" type="button" data-flip aria-controls="portrait-card" aria-expanded="false" hidden><span class="flip-symbol" aria-hidden="true">↻</span><span data-flip-label>Flip postcard</span></button>
+</div>
+```

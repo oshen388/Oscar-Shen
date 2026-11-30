@@ -1,0 +1,79 @@
+---
+title: "About"
+description: "My background, interests, finance experience, and coursework at UCLA."
+page-kind: about-page
+is-about: true
+---
+
+:::::: {.about-intro}
+::::: {.about-text}
+::: {.about-heading}
+```{=html}
+<header class="quarto-title-block"><h1 class="page-title">About me<span class="accent">.</span></h1></header>
+```
+
+[Los Angeles, California]{.location}
+:::
+
+::: {.about-bio}
+I’m a UCLA student double majoring in *Mathematics/Economics* and *Statistics and Data Science*.
+
+I’ve worked in investment banking. On the buy side, I’ve worked across private equity, private credit, real estate, and asset management. I’m looking to build a career in finance.
+
+:::
+:::::
+
+{{< include includes/_postcard.qmd >}}
+::::::
+
+:::: {.profile-section}
+## Skills and interests
+
+::: {.skills-list}
+- Microsoft Excel
+- Financial modeling
+- Investment analysis
+- Credit underwriting
+- Fixed income
+- Statistics and AI
+:::
+::::
+
+:::: {.profile-section}
+## Work experience
+
+::: {.profile-body}
+{{< include includes/_experience.qmd >}}
+:::
+::::
+
+:::: {.profile-section}
+## Education
+
+::: {.profile-body .education-body}
+### University of California, Los Angeles
+
+B.S. double major in Mathematics/Economics and Statistics and Data Science.
+
+[Expected June 2027]{.small-meta} [GPA 3.9 / 4.0]{.small-meta}
+
+I serve on the executive board of the UCLA Bruin Reserve Bank, our Monetary Policy Club.
+
+<details class="disclosure" id="course-list">
+<summary><span>Coursework (28 courses)</span><span class="toggle-mark" aria-hidden="true"></span></summary>
+
+{{< include includes/_courses.qmd >}}
+
+</details>
+:::
+::::
+
+:::: {.profile-section}
+## Honors and awards
+
+::: {.profile-body .awards}
+- **UBS–LA LBO Case Competition** [Finalist]{.list-detail} [Nov 2024]{.list-date}
+- **National Economics Challenge** [Champion]{.list-detail} [Jul 2022]{.list-date}
+- **John Locke Global Essay Competition** [High commendation in Economics]{.list-detail} [Jun 2022]{.list-date}
+:::
+::::

@@ -1,0 +1,31 @@
+project:
+  type: website
+  output-dir: docs
+  render:
+    - index.qmd
+    - projects.qmd
+    - about.qmd
+    - resume.qmd
+    - contact.qmd
+  resources:
+    - assets/
+    - .nojekyll
+
+website:
+  title: "Oscar Shen"
+  description: "Oscar Shen’s UCLA projects, background in finance, and resume."
+  search: false
+
+format:
+  html:
+    minimal: true
+    theme: none
+    template: includes/layout.html
+    toc: false
+    title-block-style: none
+    anchor-sections: false
+    section-divs: false
+    html-math-method: plain
+    lang: en
+
+editor: source

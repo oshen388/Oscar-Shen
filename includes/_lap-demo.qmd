@@ -1,0 +1,36 @@
+```{=html}
+<section class="fact-slide" data-fact="Lap times" id="lap-demo" aria-labelledby="lap-title">
+  <h2 id="lap-title">Can the faster driver have a slower average?</h2>
+  <p class="demo-intro">Imagine two F1 drivers running ten laps each. A is a second quicker in both wet and dry conditions. Give A more wet laps and watch the average.</p>
+  <div class="lap-panel" data-lap-panel hidden>
+    <fieldset class="lap-filter">
+      <legend>Compare laps</legend>
+      <label><input type="radio" name="condition" value="all" checked><span>All laps</span></label>
+      <label><input type="radio" name="condition" value="dry"><span>Dry only</span></label>
+      <label><input type="radio" name="condition" value="wet"><span>Wet only</span></label>
+    </fieldset>
+    <div class="timing-board">
+      <div class="timing-key">
+        <span class="sr-only">One mark per lap</span>
+        <span class="key-conditions"><span><i class="lap-mark dry"></i>Dry</span><span><i class="lap-mark wet"></i>Wet</span></span>
+        <span>Average lap</span>
+      </div>
+      <div class="lap-row" data-driver="a">
+        <strong>Driver A</strong><div class="lap-marks" aria-hidden="true"></div>
+        <b class="lap-time"></b><span class="lap-count"></span>
+      </div>
+      <div class="lap-row" data-driver="b">
+        <strong>Driver B</strong><div class="lap-marks" aria-hidden="true"></div>
+        <b class="lap-time"></b><span class="lap-count"></span>
+      </div>
+    </div>
+    <div class="lap-adjust">
+      <div><label for="wet-laps">Wet laps for Driver A</label><span class="range-note">Driver B takes the rest.</span></div>
+      <input type="range" id="wet-laps" min="1" max="9" step="1" value="8">
+      <output for="wet-laps" id="wet-total" aria-live="off">8 of 10</output>
+    </div>
+    <p id="lap-result" class="lap-result" aria-live="polite" aria-atomic="true"></p>
+  </div>
+  <noscript><p class="lap-fallback">Give A eight wet laps and B only two. A averages 88 seconds, while B averages 83. Give them five wet laps each and A wins, 85 seconds to 86. This reversal is called Simpson’s paradox.</p></noscript>
+</section>
+```

@@ -1,0 +1,51 @@
+---
+title: "Oscar Shen"
+description: "I’m a UCLA student studying how data can help us make better investment decisions."
+page-kind: home-page
+is-home: true
+---
+
+:::: {.hero}
+::: {.hero-copy}
+[Los Angeles, California]{.location}
+
+```{=html}
+<header class="quarto-title-block"><h1 class="display-name"><span class="given-name">Oscar</span> <span class="family-name">Shen.</span></h1>
+<p class="hero-topics">Capital markets · Statistics · AI</p></header>
+```
+
+I’m a UCLA student studying how data can help us make better investment decisions.
+
+```{=html}
+<div class="hero-actions">
+  <a class="button primary" href="projects.html">View my projects <span class="arrow east" aria-hidden="true"></span></a>
+  <a class="text-link" href="about.html">About me <span class="arrow east" aria-hidden="true"></span></a>
+</div>
+```
+:::
+
+{{< include includes/_curiosities.qmd >}}
+::::
+
+::: {.home-projects}
+## Selected projects {.section-heading}
+
+<div class="home-work-grid">
+  <article class="home-work">
+    <a class="work-link" href="projects.html#fatal-encounters">
+      <div class="work-image region-cover"><img src="assets/study-area.webp" width="1160" height="670" alt="" loading="lazy"></div>
+      <p class="work-context">UCLA Digital Humanities</p>
+      <h3>Fatal Encounters <span class="arrow east" aria-hidden="true"></span></h3>
+    </a>
+    <p>Mapping fatal police shootings in Los Angeles and Orange counties.</p>
+  </article>
+  <article class="home-work">
+    <a class="work-link" href="projects.html#lapd-searches">
+    <div class="work-image street-cover"><img src="assets/downtown-streets.webp" width="1152" height="670" alt="" loading="lazy"></div>
+    <p class="work-context">UCLA STATS 140XP <span class="status">In progress</span></p>
+    <h3>LAPD search outcomes <span class="arrow east" aria-hidden="true"></span></h3>
+    </a>
+    <p>How often do officers search someone and come up empty?</p>
+  </article>
+</div>
+:::

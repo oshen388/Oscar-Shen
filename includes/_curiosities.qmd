@@ -1,0 +1,67 @@
+```{=html}
+<div class="demo-stage">
+<div class="fact-paper" role="region" aria-label="Curiosities">
+  <div class="deck-heading">
+    <span class="deck-label">Curiosities</span>
+    <div class="deck-controls" data-deck-controls hidden>
+      <button type="button" data-step="-1" aria-label="Previous curiosity" aria-controls="fact-cards">←</button>
+      <span class="deck-count" role="status" aria-atomic="true"><span data-count>1 / 6</span><span class="sr-only" data-topic> · Lap times</span></span>
+      <button type="button" data-step="1" aria-label="Next curiosity" aria-controls="fact-cards">→</button>
+    </div>
+  </div>
+  <div class="fact-cards" id="fact-cards">
+```
+
+{{< include includes/_lap-demo.qmd >}}
+
+```{=html}
+    <section class="fact-slide" data-fact="Investment returns" aria-labelledby="return-title">
+      <h2 id="return-title">Can a gain erase an equal loss?</h2>
+      <p class="demo-intro">Start with $100. Pick a drop, then try gaining the same percentage back. Where does your money end up?</p>
+      <div class="lap-panel" data-return-panel hidden>
+        <fieldset class="lap-filter">
+          <legend>After the drop</legend>
+          <label><input type="radio" name="recovery" value="same" checked><span>Same % gain</span></label>
+          <label><input type="radio" name="recovery" value="even"><span>Break even</span></label>
+        </fieldset>
+        <dl class="balance-chart" aria-label="Account value at each step">
+          <div><dt>Start</dt><dd><span class="bar-track" aria-hidden="true"><i style="width:100%"></i></span><strong>$100</strong></dd></div>
+          <div><dt>After loss</dt><dd><span class="bar-track" aria-hidden="true"><i id="loss-bar"></i></span><strong id="loss-value">$80</strong></dd></div>
+          <div><dt>After gain</dt><dd><span class="bar-track" aria-hidden="true"><i id="gain-bar"></i></span><strong id="gain-value">$96</strong></dd></div>
+        </dl>
+        <div class="lap-adjust">
+          <label for="loss-pct">Initial drop</label>
+          <input id="loss-pct" type="range" min="5" max="60" value="20" step="5">
+          <output id="loss-readout" for="loss-pct" aria-live="off">20%</output>
+        </div>
+        <p class="lap-result" id="return-result" aria-live="polite" aria-atomic="true"></p>
+      </div>
+      <noscript><p class="lap-fallback">A 20% loss takes $100 to $80. A 20% gain on $80 gets you to $96. It takes a 25% gain to get back to $100.</p></noscript>
+    </section>
+    <section class="fact-slide" data-fact="Shared birthdays" aria-labelledby="birthday-title">
+      <h2 id="birthday-title">Two birthdays on the same flight?</h2>
+      <p class="demo-intro">As passengers board, how likely is it that at least two share a birthday? Try it with a half-empty cabin.</p>
+      <div class="lap-panel" data-birthday-panel hidden>
+        <div class="cabin-figure">
+          <div class="seat-map" id="seat-map" aria-hidden="true"></div>
+          <div class="cabin-stat"><span id="birthday-odds">50.7%</span><span>chance of a match</span></div>
+        </div>
+        <div class="lap-adjust">
+          <label for="passengers">Passengers on board</label>
+          <input id="passengers" type="range" min="2" max="60" value="23" step="1">
+          <output id="passenger-count" for="passengers" aria-live="off">23</output>
+        </div>
+        <p class="lap-result" id="birthday-result" aria-live="polite" aria-atomic="true"></p>
+      </div>
+      <noscript><p class="lap-fallback">With 23 passengers, there are 253 different pairs. The chance that at least one pair shares a birthday is about 50.7%.</p></noscript>
+      <p class="model-note">Assume independent birthdays and 365 equally likely days.</p>
+    </section>
+```
+
+{{< include includes/_more-curiosities.qmd >}}
+
+```{=html}
+  </div>
+</div>
+</div>
+```

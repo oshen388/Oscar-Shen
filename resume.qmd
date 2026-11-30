@@ -1,0 +1,29 @@
+---
+title: "Resume"
+description: "View or download Oscar Shen’s one-page resume."
+page-kind: resume-page
+is-resume: true
+---
+
+:::: {.resume-layout}
+::: {.resume-copy}
+```{=html}
+<header class="quarto-title-block"><h1 class="page-title">Resume<span class="accent">.</span></h1></header>
+```
+
+My experience in finance and my education at UCLA.
+
+[PDF · 1 page]{.file-meta}
+
+```{=html}
+<div class="resume-actions">
+  <a class="button primary" href="assets/Oscar-Shen-Resume.pdf" download="Oscar-Shen-Resume.pdf">Download PDF <span class="download-icon" aria-hidden="true">↓</span></a>
+  <a class="text-link" href="assets/Oscar-Shen-Resume.pdf" target="_blank" rel="noopener">Open PDF <span class="arrow northeast" aria-hidden="true"></span></a>
+</div>
+```
+:::
+
+<div class="resume-mount">
+  <a href="assets/Oscar-Shen-Resume.pdf" class="resume-paper" target="_blank" rel="noopener" aria-label="Open Oscar Shen’s full resume PDF in a new tab"><img src="assets/resume-preview.webp" width="1122" height="1452" alt="Preview of Oscar Shen’s one-page resume."></a>
+</div>
+::::

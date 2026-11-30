@@ -1,0 +1,20 @@
+---
+title: "Contact"
+description: "Get in touch with Oscar Shen by email or on LinkedIn."
+page-kind: contact-page
+is-contact: true
+---
+
+::: {.page-intro}
+```{=html}
+<header class="quarto-title-block"><h1 class="page-title">Contact<span class="accent">.</span></h1></header>
+```
+
+Email is the easiest way to reach me. You can also find me on LinkedIn.
+:::
+
+::: {.contact-links}
+**Email** [shen.350@g.ucla.edu](mailto:shen.350@g.ucla.edu)
+
+**LinkedIn** [Oscar Shen](https://www.linkedin.com/in/oscars350/)
+:::

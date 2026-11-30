@@ -1,0 +1,23 @@
+::: {.experience-rows .featured-roles}
+- **California State Teachers’ Retirement System (CalSTRS)** [Investments Summer Analyst]{.list-detail} [Jun – Sep 2026]{.list-date}
+- **Quid** [Private Credit Winter Analyst]{.list-detail} [Jan – Mar 2026]{.list-date}
+- **River City Bank** [Banking Academy · Fellowship]{.list-detail} [Sep – Dec 2025]{.list-date}
+- **Castle Placement** [Investment Banking Fall Analyst]{.list-detail} [Sep – Dec 2025]{.list-date}
+- **Software Growth Partners** [Venture Capital Winter Analyst]{.list-detail} [Nov 2024 – May 2025]{.list-date}
+:::
+
+<details class="disclosure more-roles" id="experience-list">
+<summary><span>Other experience (8 roles)</span><span class="toggle-mark" aria-hidden="true"></span></summary>
+
+::: {.experience-rows}
+- **Project Destined × CBRE LA** [Commercial Real Estate Fall Analyst]{.list-detail} [Oct – Nov 2024]{.list-date}
+- **Sellside Group** [Investment Banking Summer Analyst]{.list-detail} [Jun – Sep 2024]{.list-date}
+- **Wahdy Capital** [Hedge Fund Trainee]{.list-detail} [Apr – Jun 2024]{.list-date}
+- **Apex Capital Growth Partners** [Search Fund Spring Analyst]{.list-detail} [Mar – Jun 2024]{.list-date}
+- **Northern Purchase** [Search Fund Spring Analyst]{.list-detail} [Mar – May 2024]{.list-date}
+- **The Amazing Group** [Investment Banking Spring Analyst]{.list-detail} [Feb – Apr 2024]{.list-date}
+- **Yellowpoint Fund** [Macroeconomic Analyst]{.list-detail} [Jan – Jun 2024]{.list-date}
+- **Renewable Advisors** [Investment Banking Winter Analyst]{.list-detail} [Jan – Mar 2024]{.list-date}
+:::
+
+</details>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="generator" content="Quarto">
+  <meta name="theme-color" content="#f8f5ec">
+  <meta name="description" content="$if(description-meta)$$description-meta$$else$Oscar Shen’s personal portfolio at UCLA.$endif$">
+  <title>$if(is-home)$Oscar Shen$else$$title$ · Oscar Shen$endif$</title>
+  <link rel="icon" href="assets/os-monogram.png" type="image/png">
+  <link rel="preload" href="assets/fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/styles.css">
+  $if(is-home)$<script src="assets/lap-demo.js" defer></script>
+  <script src="assets/curiosities.js" defer></script>$endif$
+  $if(is-about)$<script src="assets/portfolio.js" defer></script>$endif$
+  $if(is-projects)$<script src="assets/portfolio.js" defer></script>$endif$
+</head>
+<body class="$page-kind$">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="Oscar Shen, home">
+        <span class="monogram" aria-hidden="true">os<span>.</span></span>
+        <span class="brand-name">Oscar Shen</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html"$if(is-home)$ aria-current="page"$endif$>Home</a>
+        <a href="projects.html"$if(is-projects)$ aria-current="page"$endif$>Projects</a>
+        <a href="about.html"$if(is-about)$ aria-current="page"$endif$>About</a>
+        <a href="resume.html"$if(is-resume)$ aria-current="page"$endif$>Resume</a>
+      </nav>
+      <a class="header-contact" href="contact.html"$if(is-contact)$ aria-current="page"$endif$>Get in touch <span class="arrow east" aria-hidden="true"></span></a>
+    </div>
+  </header>
+  <main id="main" class="wrap" tabindex="-1">
+$body$
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span class="footer-name">Oscar Shen<span>.</span></span>
+      <div class="footer-links">
+        <a href="contact.html"$if(is-contact)$ aria-current="page"$endif$>Contact <span class="arrow east" aria-hidden="true"></span></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

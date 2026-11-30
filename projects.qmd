@@ -1,0 +1,44 @@
+---
+title: "Projects"
+description: "My UCLA team projects on fatal police shootings in Greater Los Angeles and LAPD search outcomes."
+page-kind: projects-page
+is-projects: true
+---
+
+::: {.page-intro}
+```{=html}
+<header class="quarto-title-block"><h1 class="page-title">Projects<span class="accent">.</span></h1></header>
+```
+
+:::
+
+:::: {.project-feature #fatal-encounters}
+::: {.project-text}
+[UCLA Digital Humanities]{.eyebrow}
+
+## Fatal Encounters {#fatal-encounters-title}
+
+How did fatal police shootings vary with neighborhood income? Our team matched shooting records from 2015 to 2024 with census data for Los Angeles and Orange counties.
+
+For this upper-division Digital Humanities course, I analyzed the data and made maps and charts. I also helped design the team’s WordPress site.
+
+<a class="button primary" href="https://fatalpoliceshootings.humspace.ucla.edu/">Visit the project <span class="arrow northeast" aria-hidden="true"></span></a>
+:::
+
+{{< include includes/_study-map.qmd >}}
+::::
+
+:::: {.project-feature #lapd-searches}
+::: {.project-text}
+<div class="meta-line"><span class="eyebrow">UCLA STATS 140XP</span><span class="status">In progress</span></div>
+
+## LAPD search outcomes
+
+My team is studying how often LAPD searches turn up no evidence or contraband. We’re comparing outcomes by the reason for the stop and by police division.
+:::
+
+<figure class="atlas-figure streets-figure">
+  <img src="assets/downtown-streets.webp" width="1152" height="670" alt="Street map of downtown Los Angeles, showing Chinatown and the Arts District." loading="lazy">
+  <figcaption>Downtown Los Angeles</figcaption>
+</figure>
+::::

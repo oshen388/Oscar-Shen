@@ -1,0 +1,46 @@
+::: {.course-groups}
+
+### Mathematics
+
+- [MATH 31B]{.course-code} [Integration and Infinite Series]{.course-title}
+- [MATH 32A]{.course-code} [Calculus of Several Variables]{.course-title}
+- [MATH 32B]{.course-code} [Calculus of Several Variables]{.course-title}
+- [MATH 33A]{.course-code} [Linear Algebra and Applications]{.course-title}
+- [MATH 33B]{.course-code} [Differential Equations]{.course-title}
+- [MATH 61]{.course-code} [Introduction to Discrete Structures]{.course-title}
+- [MATH 115A]{.course-code} [Linear Algebra]{.course-title}
+- [MATH 170E]{.course-code} [Introduction to Probability and Statistics 1: Probability]{.course-title}
+- [MATH 170S]{.course-code} [Introduction to Probability and Statistics 2: Statistics]{.course-title}
+
+### Statistics and Data Science
+
+- [STATS 10]{.course-code} [Introduction to Statistical Reasoning]{.course-title}
+- [STATS 20]{.course-code} [Introduction to Statistical Programming with R]{.course-title}
+- [STATS 100C]{.course-code} [Linear Models]{.course-title}
+- [STATS 101A]{.course-code} [Introduction to Data Analysis and Regression]{.course-title}
+- [STATS 101B]{.course-code} [Introduction to Design and Analysis of Experiment]{.course-title}
+- [STATS 101C]{.course-code} [Introduction to Statistical Models and Data Mining]{.course-title}
+- [STATS 102A]{.course-code} [Introduction to Computational Statistics with R]{.course-title}
+- [STATS 102B]{.course-code} [Introduction to Computation and Optimization for Statistics]{.course-title}
+- [STATS 102C]{.course-code} [Introduction to Monte Carlo Methods]{.course-title}
+- [STATS 140XP]{.course-code} [Collaboration in Data Science]{.course-title}
+
+### Economics
+
+- [ECON 11]{.course-code} [Microeconomic Theory]{.course-title}
+- [ECON 101]{.course-code} [Microeconomic Theory]{.course-title}
+- [ECON 102]{.course-code} [Macroeconomic Theory]{.course-title}
+- [ECON 103]{.course-code} [Introduction to Econometrics]{.course-title}
+- [ECON 103L]{.course-code} [Econometrics Laboratory]{.course-title}
+- [ECON 137]{.course-code} [Introduction to Urban and Regional Economics]{.course-title}
+- [ECON 160]{.course-code} [Money and Banking]{.course-title}
+
+### Management and Accounting
+
+- [MGMT 1A]{.course-code} [Principles of Accounting]{.course-title}
+
+### Program in Computing
+
+- [COMPTNG 10A]{.course-code} [Introduction to Programming]{.course-title}
+
+:::

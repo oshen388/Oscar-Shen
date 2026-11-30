@@ -1,0 +1,14 @@
+```{=html}
+<figure class="atlas-figure study-figure">
+  <img id="study-map" src="assets/study-area.webp" width="1160" height="670" alt="Map of the study area, with Los Angeles County and Orange County highlighted.">
+  <figcaption>
+    <span>Study area</span>
+    <fieldset class="map-options" data-map-controls hidden>
+      <legend class="sr-only">Highlight a county on the study area map</legend>
+      <label><input type="radio" name="county" value="both" checked><span>Both</span></label>
+      <label><input type="radio" name="county" value="la"><span>Los Angeles</span></label>
+      <label><input type="radio" name="county" value="orange"><span>Orange</span></label>
+    </fieldset>
+  </figcaption>
+</figure>
+```
