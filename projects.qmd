@@ -1,6 +1,6 @@
 ---
 title: "Projects"
-description: "My UCLA team projects on fatal police shootings in Greater Los Angeles and LAPD search outcomes."
+description: "Airly, ETF Arena and my UCLA research on police searches and fatal shootings in Los Angeles."
 page-kind: projects-page
 is-projects: true
 ---
@@ -11,6 +11,48 @@ is-projects: true
 ```
 
 :::
+
+:::: {.project-feature #airly}
+::: {.project-text}
+[Health tracking]{.eyebrow}
+
+## Airly {#airly-title}
+
+I built Airly to help people with asthma track how their breathing changes from day to day. You can log peak flow, symptoms and inhaler use together, then review a week of readings.
+
+The journal saves entries in the browser. You can export a CSV file to bring to an appointment.
+
+<a class="button primary" href="https://airly-tracker.vercel.app/">Open Airly</a>
+:::
+
+```{=html}
+<figure class="atlas-figure">
+  <a class="project-visual" href="https://airly-tracker.vercel.app/" aria-label="Open Airly"><img src="assets/airly-overview.webp" width="1280" height="720" alt="Airly chart with 14 sample peak flow readings over seven days. The latest reading is 507 liters per minute."></a>
+  <figcaption>A week of sample peak flow readings</figcaption>
+</figure>
+```
+::::
+
+:::: {.project-feature #etf-arena}
+::: {.project-text}
+[Capital markets]{.eyebrow}
+
+## ETF Arena {#etf-arena-title}
+
+Would the same fund win on both return and risk? I built ETF Arena to compare exchange-traded funds in a knockout tournament.
+
+Pick a group of funds and a time period, then run the bracket by total return. Switch to volatility or maximum drawdown to see how the result changes.
+
+<a class="button primary" href="https://etf-arena.vercel.app/">Open ETF Arena</a>
+:::
+
+```{=html}
+<figure class="atlas-figure">
+  <a class="project-visual" href="https://etf-arena.vercel.app/" aria-label="Open ETF Arena"><img src="assets/etf-arena-overview.webp" width="1280" height="720" alt="Eight ETFs compete on six-month total return. CIBR wins this example with a return of 40.12%." loading="lazy"></a>
+  <figcaption>Six-month returns through December 22, 2026</figcaption>
+</figure>
+```
+::::
 
 :::: {.project-feature #fatal-encounters}
 ::: {.project-text}
@@ -30,15 +72,28 @@ For this upper-division Digital Humanities course, I analyzed the data and made 
 
 :::: {.project-feature #lapd-searches}
 ::: {.project-text}
-<div class="meta-line"><span class="eyebrow">UCLA STATS 140XP</span><span class="status">In progress</span></div>
+[UCLA STATS 140XP]{.eyebrow}
 
-## LAPD search outcomes
+## LAPD search outcomes {#lapd-search-outcomes}
 
-My team is studying how often LAPD searches turn up no evidence or contraband. We’re comparing outcomes by the reason for the stop and by police division.
+Our team reviewed 429,095 LAPD searches. Officers reported finding no evidence or contraband in 68% of them. We compared results by year, police division and reason for the stop.
+
+If you’re interested in the full project, please [contact me](contact.html) to request access.
+
+<a class="button primary" href="assets/stats140_poster.pdf">View poster (PDF)</a>
+
+```{=html}
+<dl class="project-data">
+  <div><dt>Source</dt><dd><a href="https://data.lacity.org/Public-Safety/LAPD-RIPA-AB-953-STOP-Person-Detail-from-7-1-2018-/bwdf-y5fe/about_data">LAPD RIPA Stop Person Detail</a></dd></div>
+  <div><dt>Related data</dt><dd><a href="https://data.lacity.org/Public-Safety/Crime-Data-from-2020-to-2024/2nrs-mtv8/about_data">LA crime data, 2020–2024</a></dd></div>
+</dl>
+```
 :::
 
-<figure class="atlas-figure streets-figure">
-  <img src="assets/downtown-streets.webp" width="1152" height="670" alt="Street map of downtown Los Angeles, showing Chinatown and the Arts District." loading="lazy">
-  <figcaption>Downtown Los Angeles</figcaption>
+```{=html}
+<figure class="atlas-figure">
+  <a class="project-visual" href="assets/stats140_poster.pdf"><img src="assets/stats140-poster.webp" width="1950" height="1300" alt="View the research poster, How often do LAPD searches come up empty? (PDF)" loading="lazy"></a>
+  <figcaption>How often do LAPD searches come up empty?</figcaption>
 </figure>
+```
 ::::

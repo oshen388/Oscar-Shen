@@ -32,6 +32,22 @@ I’m a UCLA student studying how data can help us make better investment decisi
 
 <div class="home-work-grid">
   <article class="home-work">
+    <a class="work-link" href="projects.html#airly">
+      <div class="work-image app-cover"><img src="assets/airly-cover.webp" width="1280" height="427" alt="" loading="lazy"></div>
+      <p class="work-context">Health tracking</p>
+      <h3>Airly <span class="arrow east" aria-hidden="true"></span></h3>
+    </a>
+    <p>An asthma journal for tracking peak flow, symptoms and medication.</p>
+  </article>
+  <article class="home-work">
+    <a class="work-link" href="projects.html#etf-arena">
+      <div class="work-image app-cover"><img src="assets/etf-arena-cover.webp" width="1280" height="426" alt="" loading="lazy"></div>
+      <p class="work-context">Capital markets</p>
+      <h3>ETF Arena <span class="arrow east" aria-hidden="true"></span></h3>
+    </a>
+    <p>A knockout tournament for comparing exchange-traded funds.</p>
+  </article>
+  <article class="home-work">
     <a class="work-link" href="projects.html#fatal-encounters">
       <div class="work-image region-cover"><img src="assets/study-area.webp" width="1160" height="670" alt="" loading="lazy"></div>
       <p class="work-context">UCLA Digital Humanities</p>
@@ -42,7 +58,7 @@ I’m a UCLA student studying how data can help us make better investment decisi
   <article class="home-work">
     <a class="work-link" href="projects.html#lapd-searches">
     <div class="work-image street-cover"><img src="assets/downtown-streets.webp" width="1152" height="670" alt="" loading="lazy"></div>
-    <p class="work-context">UCLA STATS 140XP <span class="status">In progress</span></p>
+    <p class="work-context">UCLA STATS 140XP</p>
     <h3>LAPD search outcomes <span class="arrow east" aria-hidden="true"></span></h3>
     </a>
     <p>How often do officers search someone and come up empty?</p>

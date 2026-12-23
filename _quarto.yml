@@ -13,7 +13,7 @@ project:
 
 website:
   title: "Oscar Shen"
-  description: "Oscar Shen’s UCLA projects, background in finance, and resume."
+  description: "Oscar Shen’s web apps, UCLA research, background in finance and resume."
   search: false
 
 format:
