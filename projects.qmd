@@ -1,6 +1,6 @@
 ---
 title: "Projects"
-description: "Airly, ETF Arena and my UCLA research on police searches and fatal shootings in Los Angeles."
+description: "BreathLog, Index Runway and my UCLA research on police searches and fatal shootings in Los Angeles."
 page-kind: projects-page
 is-projects: true
 ---
@@ -12,44 +12,46 @@ is-projects: true
 
 :::
 
-:::: {.project-feature #airly}
+:::: {.project-feature .app-project #breathlog}
 ::: {.project-text}
 [Health tracking]{.eyebrow}
 
-## Airly {#airly-title}
+## BreathLog {#breathlog-title}
 
-I built Airly to help people with asthma track how their breathing changes from day to day. You can log peak flow, symptoms and inhaler use together, then review a week of readings.
+Do your peak flow readings match how you feel?
 
-The journal saves entries in the browser. You can export a CSV file to bring to an appointment.
+I built BreathLog to keep asthma symptoms, medication use and peak flow readings in one journal. You can look back over the week and compare the numbers with your notes from each day.
 
-<a class="button primary" href="https://airly-tracker.vercel.app/">Open Airly</a>
+<a class="button primary" href="https://breathlog.app/">Open BreathLog</a>
 :::
 
 ```{=html}
 <figure class="atlas-figure">
-  <a class="project-visual" href="https://airly-tracker.vercel.app/" aria-label="Open Airly"><img src="assets/airly-overview.webp" width="1280" height="720" alt="Airly chart with 14 sample peak flow readings over seven days. The latest reading is 507 liters per minute."></a>
-  <figcaption>A week of sample peak flow readings</figcaption>
+  <a class="project-visual" href="https://breathlog.app/" aria-label="Open BreathLog">
+    <img src="assets/breathlog.webp" width="1672" height="941" alt="Olive branches form a pair of lungs, with leaves drifting on the breeze." fetchpriority="high">
+  </a>
 </figure>
 ```
 ::::
 
-:::: {.project-feature #etf-arena}
+:::: {.project-feature .app-project #index-runway}
 ::: {.project-text}
 [Capital markets]{.eyebrow}
 
-## ETF Arena {#etf-arena-title}
+## Index Runway {#index-runway-title}
 
-Would the same fund win on both return and risk? I built ETF Arena to compare exchange-traded funds in a knockout tournament.
+Would last year’s best-performing ETF still win over five years?
 
-Pick a group of funds and a time period, then run the bracket by total return. Switch to volatility or maximum drawdown to see how the result changes.
+I built Index Runway to put exchange-traded funds head to head in a knockout tournament. Pick the funds, then change the time frame or switch from total return to volatility to see who advances.
 
-<a class="button primary" href="https://etf-arena.vercel.app/">Open ETF Arena</a>
+<a class="button primary" href="https://indexrunway.com/">Open Index Runway</a>
 :::
 
 ```{=html}
 <figure class="atlas-figure">
-  <a class="project-visual" href="https://etf-arena.vercel.app/" aria-label="Open ETF Arena"><img src="assets/etf-arena-overview.webp" width="1280" height="720" alt="Eight ETFs compete on six-month total return. CIBR wins this example with a return of 40.12%." loading="lazy"></a>
-  <figcaption>Six-month returns through December 22, 2026</figcaption>
+  <a class="project-visual" href="https://indexrunway.com/" aria-label="Open Index Runway">
+    <img src="assets/index-runway.webp" width="1672" height="941" alt="Three market lines race toward a checkered flag against a pale clay sun." loading="lazy">
+  </a>
 </figure>
 ```
 ::::

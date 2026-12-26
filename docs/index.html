@@ -1,16 +1,24 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
+<html lang="en">
+<head>
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="generator" content="Quarto">
   <meta name="theme-color" content="#f8f5ec">
   <meta name="description" content="I’m a UCLA student studying how data can help us make better investment decisions.">
   <title>Oscar Shen</title>
   <link rel="icon" href="assets/os-monogram.png" type="image/png">
-  <link rel="preload" href="assets/fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin="">
+  <link rel="stylesheet" href="assets/fonts/faces.css">
   <link rel="stylesheet" href="assets/styles.css">
-  <script src="assets/lap-demo.js" defer=""></script>
-  <script src="assets/curiosities.js" defer=""></script>
-  
+  <script>
+    // Start decoding the embedded fonts before the browser lays out the first line.
+    if (document.fonts && Promise.allSettled) {
+      Promise.allSettled(Array.from(document.fonts, face => face.load()));
+    }
+  </script>
+  <link rel="stylesheet" href="assets/curiosities.css">
+  <script src="assets/lap-demo.js" defer blocking="render"></script>
+  <script src="assets/curiosities.js" defer blocking="render"></script>
   
 </head>
 <body class="home-page">
@@ -25,7 +33,6 @@
         <a href="index.html" aria-current="page">Home</a>
         <a href="projects.html">Projects</a>
         <a href="about.html">About</a>
-        <a href="resume.html">Resume</a>
       </nav>
       <a class="header-contact" href="contact.html">Get in touch <span class="arrow east" aria-hidden="true"></span></a>
     </div>
@@ -46,9 +53,9 @@
 <div class="fact-paper" role="region" aria-label="Curiosities">
   <div class="deck-heading">
     <span class="deck-label">Curiosities</span>
-    <div class="deck-controls" data-deck-controls="" hidden="">
+    <div class="deck-controls" data-deck-controls hidden>
       <button type="button" data-step="-1" aria-label="Previous curiosity" aria-controls="fact-cards">←</button>
-      <span class="deck-count" role="status" aria-atomic="true"><span data-count="">1 / 6</span><span class="sr-only" data-topic=""> · Lap times</span></span>
+      <span class="deck-count" role="status" aria-atomic="true"><span data-count>1 / 6</span><span class="sr-only" data-topic> · Lap times</span></span>
       <button type="button" data-step="1" aria-label="Next curiosity" aria-controls="fact-cards">→</button>
     </div>
   </div>
@@ -56,10 +63,10 @@
 <section class="fact-slide" data-fact="Lap times" id="lap-demo" aria-labelledby="lap-title">
   <h2 id="lap-title">Can the faster driver have a slower average?</h2>
   <p class="demo-intro">Imagine two F1 drivers running ten laps each. A is a second quicker in both wet and dry conditions. Give A more wet laps and watch the average.</p>
-  <div class="lap-panel" data-lap-panel="" hidden="">
+  <div class="lap-panel" data-lap-panel hidden>
     <fieldset class="lap-filter">
       <legend>Compare laps</legend>
-      <label><input type="radio" name="condition" value="all" checked=""><span>All laps</span></label>
+      <label><input type="radio" name="condition" value="all" checked><span>All laps</span></label>
       <label><input type="radio" name="condition" value="dry"><span>Dry only</span></label>
       <label><input type="radio" name="condition" value="wet"><span>Wet only</span></label>
     </fieldset>
@@ -90,10 +97,10 @@
     <section class="fact-slide" data-fact="Investment returns" aria-labelledby="return-title">
       <h2 id="return-title">Can a gain erase an equal loss?</h2>
       <p class="demo-intro">Start with $100. Pick a drop, then try gaining the same percentage back. Where does your money end up?</p>
-      <div class="lap-panel" data-return-panel="" hidden="">
+      <div class="lap-panel" data-return-panel hidden>
         <fieldset class="lap-filter">
           <legend>After the drop</legend>
-          <label><input type="radio" name="recovery" value="same" checked=""><span>Same % gain</span></label>
+          <label><input type="radio" name="recovery" value="same" checked><span>Same % gain</span></label>
           <label><input type="radio" name="recovery" value="even"><span>Break even</span></label>
         </fieldset>
         <dl class="balance-chart" aria-label="Account value at each step">
@@ -113,7 +120,7 @@
     <section class="fact-slide" data-fact="Shared birthdays" aria-labelledby="birthday-title">
       <h2 id="birthday-title">Two birthdays on the same flight?</h2>
       <p class="demo-intro">As passengers board, how likely is it that at least two share a birthday? Try it with a half-empty cabin.</p>
-      <div class="lap-panel" data-birthday-panel="" hidden="">
+      <div class="lap-panel" data-birthday-panel hidden>
         <div class="cabin-figure">
           <div class="seat-map" id="seat-map" aria-hidden="true"></div>
           <div class="cabin-stat"><span id="birthday-odds">50.7%</span><span>chance of a match</span></div>
@@ -131,7 +138,7 @@
 <section class="fact-slide" data-fact="Spam filters" aria-labelledby="spam-title">
   <h2 id="spam-title">Your email was flagged. Is it really spam?</h2>
   <p class="demo-intro">This filter catches 99% of spam and flags 1% of ordinary mail by mistake. Change what’s in a 10,000-message inbox and see what ends up in the spam folder.</p>
-  <div class="lap-panel" id="spam-panel" hidden="">
+  <div class="lap-panel" id="spam-panel" hidden>
     <div class="flag-chart">
       <span class="work-context">Inside the spam folder</span>
       <div class="flag-strip" aria-hidden="true"><span id="spam-strip"></span></div>
@@ -152,7 +159,7 @@
 <section class="fact-slide" data-fact="Bus bunching" aria-labelledby="bus-title">
   <h2 id="bus-title">Why does the bus always seem late?</h2>
   <p class="demo-intro">Two buses come every 20 minutes. Slide the middle arrival later and see how long you’d wait if you showed up at a random time.</p>
-  <div class="lap-panel" id="bus-panel" hidden="">
+  <div class="lap-panel" id="bus-panel" hidden>
     <figure class="bus-chart">
       <div class="bus-axis"><span>0 min</span><span>10</span><span>20 min</span></div>
       <div class="bus-service"><span>Even spacing</span><div class="bus-track" aria-hidden="true"><i></i><i></i><i></i></div></div>
@@ -171,18 +178,18 @@
 <section class="fact-slide" data-fact="The three-door game" aria-labelledby="doors-title">
   <h2 id="doors-title">Would you switch doors?</h2>
   <p class="demo-intro">One door hides a car. The other two hide goats. Pick a door. The host knows where the car is and will always open a different door to show you a goat.</p>
-  <div class="lap-panel" id="door-panel" hidden="">
+  <div class="lap-panel" id="door-panel" hidden>
     <div class="door-line" role="group" aria-label="Choose a door">
       <button class="game-door" type="button"><span>Door 1</span><strong>?</strong></button>
       <button class="game-door" type="button"><span>Door 2</span><strong>?</strong></button>
       <button class="game-door" type="button"><span>Door 3</span><strong>?</strong></button>
     </div>
     <p class="door-message" id="door-result" aria-live="polite" aria-atomic="true">Pick the door you think hides the car.</p>
-    <div class="door-actions" id="door-choices" hidden="">
+    <div class="door-actions" id="door-choices" hidden>
       <button type="button" id="door-keep">Keep my door</button>
       <button type="button" id="door-switch">Switch doors</button>
     </div>
-    <button class="door-again" type="button" id="door-again" hidden="">Play again</button>
+    <button class="door-again" type="button" id="door-again" hidden>Play again</button>
   </div>
   <noscript><p class="lap-fallback">Your first pick wins one time in three. Switching wins whenever that first pick was a goat, which happens two times in three.</p></noscript>
 </section>
@@ -190,66 +197,6 @@
 </div>
 </div>
 </div>
-<section id="selected-projects" class="section-heading home-projects">
-<h2 class="section-heading">Selected projects</h2>
-<div class="home-work-grid">
-  <article class="home-work">
-    <a class="work-link" href="projects.html#airly">
-      <div class="work-image app-cover"><img src="assets/airly-cover.webp" width="1280" height="427" alt="" loading="lazy"></div>
-      <p class="work-context">Health tracking</p>
-      <h3>Airly <span class="arrow east" aria-hidden="true"></span></h3>
-    </a>
-    <p>An asthma journal for tracking peak flow, symptoms and medication.</p>
-  </article>
-  <article class="home-work">
-    <a class="work-link" href="projects.html#etf-arena">
-      <div class="work-image app-cover"><img src="assets/etf-arena-cover.webp" width="1280" height="426" alt="" loading="lazy"></div>
-      <p class="work-context">Capital markets</p>
-      <h3>ETF Arena <span class="arrow east" aria-hidden="true"></span></h3>
-    </a>
-    <p>A knockout tournament for comparing exchange-traded funds.</p>
-  </article>
-<article class="home-work">
-<a class="work-link" href="projects.html#fatal-encounters">
-<div class="work-image region-cover">
-<img src="assets/study-area.webp" width="1160" height="670" alt="" loading="lazy">
-</div>
-<p class="work-context">
-UCLA Digital Humanities
-</p>
-<h3>
-Fatal Encounters <span class="arrow east" aria-hidden="true"></span>
-</h3>
-</a>
-<p>
-Mapping fatal police shootings in Los Angeles and Orange counties.
-</p>
-</article>
-<article class="home-work">
-<a class="work-link" href="projects.html#lapd-searches">
-<div class="work-image street-cover">
-<img src="assets/downtown-streets.webp" width="1152" height="670" alt="" loading="lazy">
-</div>
-<p class="work-context">
-UCLA STATS 140XP
-</p>
-<h3>
-LAPD search outcomes <span class="arrow east" aria-hidden="true"></span>
-</h3>
-</a>
-<p>
-How often do officers search someone and come up empty?
-</p>
-</article>
-</div>
-</section>
-
   </main>
-  <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <span class="footer-name">Oscar Shen<span>.</span></span>
-    </div>
-  </footer>
-
-
-</body></html>
+</body>
+</html>

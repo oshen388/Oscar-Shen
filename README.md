@@ -1,59 +1,53 @@
 # Oscar Shen’s portfolio
 
-A five-page Quarto website for UCLA STATS 140XP. The rendered copy is in `docs/`.
+The editable Quarto project and its static output are included. Open `docs/index.html` for a local preview. The site needs no API keys, backend or external font service.
 
-## Preview or edit
+## Publish the included build
 
-Open `docs/index.html` to browse the site locally. All fonts and images are bundled with the project.
+The site root is `docs/`. Deploy its **contents** if your host expects an index file at the root. Keep the entire folder structure intact, including `docs/assets/fonts/` and both PDFs.
 
-To edit, open `oscarshen.Rproj` in RStudio or open the project folder in a text editor. Install the [Quarto CLI](https://quarto.org/docs/get-started/) for local rendering. Run these commands from the folder containing `_quarto.yml`.
+- **GitHub and Vercel** — Commit the updated Quarto source and `docs/` together. With the repository root as the Vercel project root, use the Other framework preset, leave the build command empty and set the output directory to `docs`. An existing project that already serves `docs/` can keep its current settings.
+- **GitHub Pages** — Deploy from the branch containing your changes with `/docs` as the publishing folder.
+- **Netlify** — Upload the rendered `docs` folder.
+
+When updating a checkout, replace the old site files and remove obsolete assets. Keep the repository’s own Git metadata, domain configuration and deployment settings.
+
+## Edit and rebuild
+
+Open `oscarshen.Rproj` in RStudio or open this folder in a text editor. The original project used Quarto 1.8.27. With the [Quarto CLI](https://quarto.org/docs/get-started/) installed, run the following from the directory containing `_quarto.yml`.
 
 ```sh
 quarto preview
 ```
 
-Preview shows edits as you make them. Run the following command to rebuild all five pages in `docs/`.
+To regenerate the deployable files after editing, run
 
 ```sh
 quarto render
 ```
 
-The original project used Quarto 1.8.27. The pages use Markdown and HTML and require no R or Python packages.
+No R or Python packages are needed. The included HTML was generated with Pandoc using the shared template and expanded Quarto includes. A full Quarto render may change markup formatting.
 
-## Publish
+## Site files
 
-**Netlify.** Unzip the project and drag the `docs` folder to [Netlify Drop](https://app.netlify.com/drop). `index.html` is directly inside the folder you drop.
-
-**GitHub Pages.** Unzip the full Quarto project and upload its contents to the root of a GitHub repository. Include `docs/`. In **Settings → Pages**, choose **Deploy from a branch**, select **main** and **/docs**, then save. After editing a page, run `quarto render` and commit the changed source files and `docs/` together.
-
-For the course submission, use the published website URL and the GitHub repository URL.
-
-## Where to edit
-
-| File | Content |
+| Source | Purpose |
 | --- | --- |
-| `index.qmd` | Home introduction and featured projects |
-| `includes/_curiosities.qmd`, `assets/curiosities.js` | Homepage card navigation, investment recovery, and birthday probabilities |
-| `includes/_more-curiosities.qmd`, `assets/curiosities.js` | Spam filter, bus wait, and three-door experiments |
-| `includes/_lap-demo.qmd`, `assets/lap-demo.js` | Formula One lap comparison |
-| `projects.qmd` | App links, project descriptions, data sources and the STATS 140XP poster |
-| `about.qmd` | Biography, skills, education, and awards |
-| `includes/_experience.qmd` | Roles in the work experience section |
-| `includes/_courses.qmd` | Course codes and titles, grouped by department |
-| `resume.qmd` | Resume page and download links |
-| `assets/Oscar-Shen-Resume.pdf`, `assets/resume-preview.webp` | Downloadable resume and its one-page preview. Replace both when updating the resume. |
+| `index.qmd` | Introduction, Curiosities and links to Projects and About |
+| `includes/_curiosities.qmd`, `includes/_lap-demo.qmd`, `includes/_more-curiosities.qmd` | Six interactive Curiosities cards |
+| `assets/curiosities.css`, `assets/curiosities.js`, `assets/lap-demo.js` | Card layout, navigation, sliders and the three-door game |
+| `projects.qmd` | All four projects, links, artwork and poster |
+| `about.qmd` | Biography, direct resume link, skills, education and awards |
 | `contact.qmd` | Email and LinkedIn |
-| `includes/layout.html` | Shared navigation, header contact link and footer |
-| `assets/styles.css` | Typography, colors, and layout |
+| `resume.qmd` | Existing bookmark for visitors who saved the former resume page |
+| `includes/layout.html` | Navigation, metadata, stylesheets and footer |
+| `includes/_experience.qmd`, `includes/_courses.qmd` | Work experience and course lists |
+| `includes/_postcard.qmd`, `includes/_study-map.qmd` | Portrait and research map |
+| `assets/styles.css`, `assets/portfolio.js` | Page styles, portrait flip and county highlighting |
 
-## Project media
+## Media and typography
 
-The full STATS 140XP poster is in `assets/stats140_poster.pdf`. Its linked preview is `assets/stats140-poster.webp`. The project description distinguishes the LAPD stop records cited on the poster from the related LA crime dataset.
+The About link opens `assets/Oscar-Shen-Resume.pdf`. The bookmarked resume page also uses `assets/resume-preview.webp`. Update both when revising the document. The STATS 140XP poster uses `assets/stats140_poster.pdf` and `assets/stats140-poster.webp`.
 
-Airly and ETF Arena each have a homepage cover and a Projects overview in `assets/`. The illustrations use Airly’s sample journal and artwork and ETF Arena’s sample bracket and trophy. The ETF illustration uses six-month returns through December 22, 2026. These images are static and do not require an API or a live app connection.
+The two app illustrations are original editorial artwork. The Index Runway illustration is conceptual and does not represent actual market data. The maps use 2024 U.S. Census Bureau [TIGER/Line roads](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html) and [cartographic boundaries](https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html).
 
-## Artwork
-
-The maps use 2024 U.S. Census Bureau [TIGER/Line roads](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html) and [cartographic boundaries](https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html). The county map shows the Digital Humanities study area. The street maps frame the West Los Angeles postcard and the LAPD project.
-
-The portrait and resume were supplied by Oscar Shen. The bundled Instrument Serif, DM Sans, and IBM Plex Mono fonts include their licenses in `assets/fonts/`.
+The shared stylesheet `assets/fonts/faces.css` embeds the supplied Instrument Serif regular and italic, DM Sans and IBM Plex Mono WOFF2 files. A short script in the layout starts decoding them before the browser lays out the page. The CSS also works with JavaScript disabled. The stylesheet can be cached across pages. If using a custom Content Security Policy, allow data URLs for fonts. Original font files and licenses are in `assets/fonts/`.

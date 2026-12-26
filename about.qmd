@@ -20,6 +20,12 @@ I’m a UCLA student double majoring in *Mathematics/Economics* and *Statistics 
 
 I’ve worked in investment banking. On the buy side, I’ve worked across private equity, private credit, real estate, and asset management. I’m looking to build a career in finance.
 
+```{=html}
+<a class="resume-link" href="assets/Oscar-Shen-Resume.pdf" target="_blank" rel="noopener">
+  <svg aria-hidden="true" width="16" height="18" viewBox="0 0 16 18" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round"><path d="M2.5 1.5h7L14 6v10.5H2.5z"/><path d="M9.5 1.5V6H14M5.5 9.5h5.4M5.5 12.5h4"/></svg>
+  <span>View my resume (PDF)</span><span class="sr-only"> (opens in a new tab)</span>
+</a>
+```
 :::
 :::::
 
@@ -56,8 +62,6 @@ I’ve worked in investment banking. On the buy side, I’ve worked across priva
 B.S. double major in Mathematics/Economics and Statistics and Data Science.
 
 [Expected June 2027]{.small-meta} [GPA 3.9 / 4.0]{.small-meta}
-
-I serve on the executive board of the UCLA Bruin Reserve Bank, our Monetary Policy Club.
 
 <details class="disclosure" id="course-list">
 <summary><span>Coursework (28 courses)</span><span class="toggle-mark" aria-hidden="true"></span></summary>
